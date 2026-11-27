@@ -1,0 +1,19 @@
+E:\Dokumenti\RTV\C# projekti\Programma83\bin\Debug\Programma83.exe.config
+E:\Dokumenti\RTV\C# projekti\Programma83\bin\Debug\Programma83.exe
+E:\Dokumenti\RTV\C# projekti\Programma83\bin\Debug\Programma83.pdb
+E:\Dokumenti\RTV\C# projekti\Programma83\obj\Debug\Programma83.csprojAssemblyReference.cache
+E:\Dokumenti\RTV\C# projekti\Programma83\obj\Debug\Programma83.Form1.resources
+E:\Dokumenti\RTV\C# projekti\Programma83\obj\Debug\Programma83.Properties.Resources.resources
+E:\Dokumenti\RTV\C# projekti\Programma83\obj\Debug\Programma83.csproj.GenerateResource.cache
+E:\Dokumenti\RTV\C# projekti\Programma83\obj\Debug\Programma83.exe
+E:\Dokumenti\RTV\C# projekti\Programma83\obj\Debug\Programma83.pdb
+C:\Users\SimpleDuck\Desktop\School stuff\programming\module 3\Programma83\bin\Debug\Programma83.exe.config
+C:\Users\SimpleDuck\Desktop\School stuff\programming\module 3\Programma83\bin\Debug\Programma83.exe
+C:\Users\SimpleDuck\Desktop\School stuff\programming\module 3\Programma83\bin\Debug\Programma83.pdb
+C:\Users\SimpleDuck\Desktop\School stuff\programming\module 3\Programma83\obj\Debug\Programma83.csproj.AssemblyReference.cache
+C:\Users\SimpleDuck\Desktop\School stuff\programming\module 3\Programma83\obj\Debug\Programma83.Form1.resources
+C:\Users\SimpleDuck\Desktop\School stuff\programming\module 3\Programma83\obj\Debug\Programma83.Properties.Resources.resources
+C:\Users\SimpleDuck\Desktop\School stuff\programming\module 3\Programma83\obj\Debug\Programma83.csproj.GenerateResource.cache
+C:\Users\SimpleDuck\Desktop\School stuff\programming\module 3\Programma83\obj\Debug\Programma83.csproj.CoreCompileInputs.cache
+C:\Users\SimpleDuck\Desktop\School stuff\programming\module 3\Programma83\obj\Debug\Programma83.exe
+C:\Users\SimpleDuck\Desktop\School stuff\programming\module 3\Programma83\obj\Debug\Programma83.pdb
