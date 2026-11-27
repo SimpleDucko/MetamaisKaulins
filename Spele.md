@@ -25,4 +25,24 @@ Struktūrskice -
 <img width="300" height="400" alt="jumtsgrida" src="https://github.com/user-attachments/assets/78a778cf-d79d-4cb5-b6bb-9b9196c1a635" />
 
 
-Testpiemēru kopa šeit -
+Testpiemēru kopa -
+
+Testiem paņēmu savu kauliņu un atbildes uz lapas uzrakstīju spēles atdarīšanai.
+
+Tests 1 -
+1. Metiens - 4 ; Jumtam +1 un Grīdai -1
+2. Metiens - 6 ; Jumtam +2 un Grīdai -2 ; Jumts uzvar
+
+Tests 2 - 
+1. Metiens - 6 ; Jumtam +2 un Grīdai -2
+2. Metiens - 1 ; Jumtam -2 un Grīdai +2
+3. Metiens - 4 ; Jumtam +1 un Grīdai -1
+4. Metiens - 4 ; Jumtam +1 un Grīdai -1
+5. Metiens - 5 ; Jumtam +1 un Grīdai -1 ; Jumts uzvar
+
+Tests 3 - 
+1. Metiens - 3 ; Jumtam +1 un Grīdai -1
+2. Metiens - 2 ; Jumtam -1 un Grīdai +1
+3. Metiens - 3 ; Jumtam +1 un Grīdai -1
+4. Metiens - 4 ; Jumtam +1 un Grīdai -1
+5. Metiens - 3 ; Jumtam +1 un Grīdai -1 ; Jumts uzvar
